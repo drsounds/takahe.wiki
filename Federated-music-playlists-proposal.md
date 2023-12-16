@@ -7,13 +7,12 @@
 
 ````json
 {
-"@Type":"Playlist",
-"data":{
-    "name":"Playlist",
-    "items": [
-        {
-            "@type": "PlaylistItem"
-        }
+    "@context": "https://schema.org",
+    "@type":"Playlist",
+    "track": [
+        "@type": "MusicTrack",
+        "name": "Test",
+        "byArtist": "Test"
     ]
 }
 ````

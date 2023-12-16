@@ -10,9 +10,11 @@
     "@context": "https://schema.org",
     "@type":"Playlist",
     "track": [
-        "@type": "MusicTrack",
-        "name": "Test",
-        "byArtist": "Test"
+        {
+            "@type": "MusicTrack",
+            "name": "Test",
+            "byArtist": "Test"
+        }
     ]
 }
 ````

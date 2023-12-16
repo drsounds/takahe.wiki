@@ -8,7 +8,7 @@
 ````json
 {
     "@context": "https://schema.org",
-    "@type":"Playlist",
+    "@type":"MusicPlaylist",
     "track": [
         {
             "@type": "MusicTrack",

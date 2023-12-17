@@ -13,6 +13,12 @@ Forking a mastodon client app, add Spotify or MusicKit (or similar integration) 
 Spotify integration is a no brainer however they've become
 even more restricted in the recent years, so I am considering implementing it with MusicKit (Apple Music) instead
 
+# Track resolution
+
+Apart from other playlist formats we do not enter any proprierty id in our playlist rows, such Spotify URI or Apple Music ID, instead our suggested resolution algorithm is following:
+If recording row has ISRC, lookup based on that in the particular service api
+Otherwise, search by track, version, album and artist titles
+
 # Authentication
 
 Based on Takahē auth system.

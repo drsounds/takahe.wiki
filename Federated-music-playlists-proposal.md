@@ -10,15 +10,16 @@
 
 "items":[
    "number":1,
-   "track": {
-      "recording": {
+   "track": { // Particular track entry of a release
+      "recording": { // MusicalRecording
           "name": "Astralnaut",
+          "version": "Atmospheric Version",
           "creators": [
                {
-                   "name": "Dr. Sounds"
+                   "name": "Dr. Sounds" // We want to use the common term creator because creators today does multiple type
                }
           ],
-          "isrc": "SEX5S00101"
+          "isrc": "SEX5S00101" 
       },
       "number": 1,
       "release": {
